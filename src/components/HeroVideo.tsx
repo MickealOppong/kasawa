@@ -7,13 +7,13 @@ export function HeroVideo() {
   useEffect(() => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     // Browsers may block autoplay; the poster and play button remain.
-    videoRef.current?.play().catch(() => {});
+    videoRef.current?.play().catch(() => { });
   }, []);
 
   function toggle() {
     const video = videoRef.current;
     if (!video) return;
-    if (video.paused) video.play().catch(() => {});
+    if (video.paused) video.play().catch(() => { });
     else video.pause();
   }
 
@@ -31,7 +31,7 @@ export function HeroVideo() {
         onPlay={() => setPlaying(true)}
         onPause={() => setPlaying(false)}
       />
-      <button type="button" onClick={toggle}>
+      <button type="button" onClick={toggle} style={{ display: 'none' }}>
         {playing ? "Zatrzymaj" : "Odtwórz"}
       </button>
     </div>
