@@ -6,19 +6,19 @@ export function HeroSection() {
     <section className="cine" id="top">
       <HeroVideo />
       <div className="site-container cine-copy">
-        <h1>
+        <h1>KASAWA</h1>
+        <p className="cine-tagline">
           Kupowanie i sprzedawanie.
           <RotatingWords />
-        </h1>
+        </p>
         <p className="lead">
-          KASAWA zarządza usługami, które pomagają ograniczać bariery w handlu
-          i ułatwiają codzienne transakcje. Naszą obecną działalnością jest
-          kasoa.pl — marketplace łączący kupujących i prywatnych sprzedawców.
+          KASAWA sp. z o.o. to polska spółka. Zarządzamy usługami, które
+          pomagają ograniczać bariery w handlu i ułatwiają codzienne transakcje.
         </p>
         <div className="hero-actions">
-          <a className="button" href="#o-firmie">Poznaj KASAWA</a>
-          <a className="button button-secondary" href="https://kasoa.pl" target="_blank" rel="noreferrer">
-            Odwiedź kasoa.pl
+          <a className="button" href="#o-firmie">Poznaj spółkę</a>
+          <a className="button button-secondary" href="#kasoa">
+            Nasza działalność
           </a>
         </div>
         <p className="hero-note">
