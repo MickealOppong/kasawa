@@ -34,3 +34,14 @@ If you are developing a production application, we recommend enabling type-aware
 
 See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
 # kasawa
+
+## Kasoa photography assets
+
+The homepage now includes locally hosted marketplace photography in `public/images/`:
+
+- `kasoa-marketplace-lifestyle.jpg` — hero and BNPL feature image
+- `kasoa-fashion.jpg` — fashion category tile
+- `kasoa-accessories.jpg` — accessories category tile
+- `kasoa-home.jpg` — home and garden category tile
+
+These assets are served from the site's `/images/` path and do not require a third-party image host.
